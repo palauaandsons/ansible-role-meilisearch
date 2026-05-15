@@ -24,6 +24,8 @@ galaxy_info:
       versions:
         - Stretch
         - Buster
+        - Bullseye
+        - Bookworm
     - name: Fedora
       versions:
         - 31
@@ -36,3 +38,5 @@ galaxy_info:
       versions:
         - Bionic
         - Focal
+        - Jammy
+        - Noble
