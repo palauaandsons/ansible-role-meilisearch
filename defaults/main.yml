@@ -8,6 +8,7 @@ meilisearch_stable_os:
   - Debian 9
   - Debian 10
   - Debian 11
+  - Debian 12
   - Fedora 32
   - Fedora 33
   - Fedora 34
@@ -16,6 +17,8 @@ meilisearch_stable_os:
   # - openSUSE Leap 42
   - Ubuntu 18
   - Ubuntu 20
+  - Ubuntu 22
+  - Ubuntu 24
 
 meilisearch_state: started
 meilisearch_enabled_at_boot: 'true'
